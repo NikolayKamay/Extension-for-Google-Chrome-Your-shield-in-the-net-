@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "#КиберПраво - Твой щит в сети",
+  "short_name": "Твой щит в сети",
+  "description": "Предупреждает о посещении ресурсов, внесённых в Республиканский список экстремистских материалов Республики Беларусь.",
+  "version": "1.0.0",
+  "author": "Rusinovich Nikolay",
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "#КиберПраво - Твой щит в сети",
+    "default_icon": {
+      "16":  "icons/icon16.png",
+      "48":  "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "webNavigation",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["warning.html", "admin.html", "criminal.html", "law-back.js"],
+      "matches":   ["<all_urls>"]
+    }
+  ]
+}

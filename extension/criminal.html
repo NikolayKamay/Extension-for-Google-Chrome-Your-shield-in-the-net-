@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Уголовная ответственность — #КиберПраво - Твой щит в сети</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: #f5f5f5;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #212121;
+      padding: 32px 16px;
+    }
+
+    .container { max-width: 760px; margin: 0 auto; }
+
+    .breadcrumb {
+      font-size: 13px;
+      color: #757575;
+      margin-bottom: 24px;
+    }
+    .breadcrumb-back {
+      color: #1565c0;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .breadcrumb-back:hover { text-decoration: underline; }
+    .breadcrumb span { margin: 0 6px; }
+
+    .doc-header {
+      background: #fff;
+      border-radius: 10px 10px 0 0;
+      border-top: 5px solid #b71c1c;
+      padding: 28px 32px 20px;
+    }
+
+    .doc-type {
+      display: inline-block;
+      background: #fce4ec;
+      color: #b71c1c;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    .doc-header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #212121;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+
+    .doc-meta { font-size: 13px; color: #757575; }
+
+    .toc {
+      background: #fff;
+      border-top: 1px solid #f0f0f0;
+      padding: 20px 32px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: #757575;
+      margin-bottom: 12px;
+    }
+
+    .toc-list { list-style: none; }
+    .toc-list li { border-bottom: 1px solid #f5f5f5; }
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 7px 0;
+      font-size: 13.5px;
+      color: #1565c0;
+      text-decoration: none;
+    }
+    .toc-list a:hover { text-decoration: underline; }
+    .toc-num {
+      font-weight: 700;
+      color: #b71c1c;
+      white-space: nowrap;
+      min-width: 36px;
+      font-size: 13px;
+    }
+
+    .articles {
+      background: #fff;
+      border-radius: 0 0 10px 10px;
+      padding: 0 32px 36px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    }
+
+    .article {
+      padding-top: 32px;
+      border-top: 2px solid #f0f0f0;
+      margin-top: 4px;
+    }
+
+    .article-number {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: #b71c1c;
+      margin-bottom: 8px;
+    }
+
+    .article-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #212121;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+
+    .part { margin-bottom: 24px; }
+
+    .part-body {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.85;
+      text-align: justify;
+    }
+
+    .part-body .num { font-weight: 700; margin-right: 4px; }
+
+    .sanction {
+      background: #fce4ec;
+      border-left: 3px solid #b71c1c;
+      border-radius: 0 6px 6px 0;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .note {
+      background: #e8f5e9;
+      border-left: 3px solid #388e3c;
+      border-radius: 0 6px 6px 0;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 14px;
+      color: #1b5e20;
+      line-height: 1.75;
+    }
+
+    .note-label { font-weight: 700; margin-bottom: 4px; }
+
+    .divider { height: 1px; background: #f0f0f0; margin: 24px 0; }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      padding: 10px 18px;
+      background: #b71c1c;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-back:hover { background: #c62828; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="breadcrumb">
+    <a class="breadcrumb-back">← Вернуться</a>
+    <span>·</span>
+    Уголовная ответственность
+  </div>
+
+  <div class="doc-header">
+    <span class="doc-type">Уголовный кодекс</span>
+    <h1>Уголовный кодекс Республики Беларусь</h1>
+    <p class="doc-meta">9 июля 1999 г. № 275-З</p>
+  </div>
+
+  <div class="toc">
+    <p class="toc-title">Содержание</p>
+    <ul class="toc-list">
+      <li><a href="#art361-1"><span class="toc-num">361<sup>1</sup></span>Создание экстремистского формирования либо участие в нем</a></li>
+      <li><a href="#art361-2"><span class="toc-num">361<sup>2</sup></span>Финансирование экстремистской деятельности</a></li>
+      <li><a href="#art361-3"><span class="toc-num">361<sup>3</sup></span>Участие на территории иностранного государства в вооруженном формировании или вооруженном конфликте, военных действиях, вербовка либо подготовка лиц к такому участию</a></li>
+      <li><a href="#art361-4"><span class="toc-num">361<sup>4</sup></span>Содействие экстремистской деятельности</a></li>
+      <li><a href="#art361-5"><span class="toc-num">361<sup>5</sup></span>Прохождение обучения или иной подготовки для участия в экстремистской деятельности</a></li>
+    </ul>
+  </div>
+
+  <div class="articles">
+
+    <!-- 361¹ -->
+    <div class="article" id="art361-1">
+      <p class="article-number">Статья 361<sup>1</sup></p>
+      <h2 class="article-title">Создание экстремистского формирования либо участие в нем</h2>
+
+      <div class="part">
+        <p class="part-body"><span class="num">1.</span> Создание экстремистского формирования, а равно формирования, деятельность которого направлена на реабилитацию нацизма, либо руководство таким формированием или входящим в него структурным подразделением –</p>
+        <div class="sanction">наказываются ограничением свободы на срок до пяти лет или лишением свободы на срок от трех до семи лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="part">
+        <p class="part-body"><span class="num">2.</span> Те же деяния, совершенные повторно либо должностным лицом с использованием своих служебных полномочий, –</p>
+        <div class="sanction">наказываются ограничением свободы на срок от трех до пяти лет или лишением свободы на срок от шести до десяти лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="part">
+        <p class="part-body"><span class="num">3.</span> Вхождение лица в состав экстремистского формирования в целях совершения преступления экстремистской направленности (участие в экстремистском формировании) –</p>
+        <div class="sanction">наказывается ограничением свободы на срок до четырех лет или лишением свободы на срок от двух до шести лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="note">
+        <p class="note-label">Примечание.</p>
+        <p>Лицо освобождается от уголовной ответственности по настоящей статье и статьям 361<sup>4</sup> и 361<sup>5</sup> настоящего Кодекса, если оно своевременным сообщением государственным органам или иным образом способствовало выявлению, предотвращению либо пресечению деяний, отнесенных законодательством к экстремистской деятельности.</p>
+      </div>
+    </div>
+
+    <!-- 361² -->
+    <div class="article" id="art361-2">
+      <p class="article-number">Статья 361<sup>2</sup></p>
+      <h2 class="article-title">Финансирование экстремистской деятельности</h2>
+
+      <div class="part">
+        <p class="part-body"><span class="num">1.</span> Предоставление или сбор денежных средств, ценных бумаг либо иного имущества, в том числе имущественных прав и исключительных прав на результаты интеллектуальной деятельности, любым способом для заведомого обеспечения экстремистской деятельности, деятельности, направленной на реабилитацию нацизма, –</p>
+        <div class="sanction">наказываются арестом, или ограничением свободы на срок до пяти лет, или лишением свободы на срок от трех до пяти лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="part">
+        <p class="part-body"><span class="num">2.</span> Те же деяния, совершенные повторно, либо группой лиц по предварительному сговору, либо должностным лицом с использованием своих служебных полномочий, –</p>
+        <div class="sanction">наказываются лишением свободы на срок от пяти до восьми лет со штрафом.</div>
+      </div>
+
+      <div class="note">
+        <p class="note-label">Примечание.</p>
+        <p>Лицо, совершившее финансирование экстремистской деятельности, освобождается от уголовной ответственности по настоящей статье, если оно своевременно заявило о содеянном и (или) иным образом способствовало предотвращению или выявлению этого преступления.</p>
+      </div>
+    </div>
+
+    <!-- 361³ -->
+    <div class="article" id="art361-3">
+      <p class="article-number">Статья 361<sup>3</sup></p>
+      <h2 class="article-title">Участие на территории иностранного государства в вооруженном формировании или вооруженном конфликте, военных действиях, вербовка либо подготовка лиц к такому участию</h2>
+
+      <div class="part">
+        <p class="part-body"><span class="num">1.</span> Участие гражданина Республики Беларусь или постоянно проживающего в Республике Беларусь лица без гражданства на территории иностранного государства в вооруженном формировании одной из противоборствующих сторон, а равно участие в вооруженном конфликте, военных действиях без уполномочия государства и при отсутствии признаков преступления, предусмотренного статьей 133 настоящего Кодекса, –</p>
+        <div class="sanction">наказываются ограничением свободы на срок до пяти лет или лишением свободы на срок от двух до пяти лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="part">
+        <p class="part-body"><span class="num">2.</span> Вербовка, обучение, иная подготовка либо использование граждан Республики Беларусь или постоянно проживающих в Республике Беларусь лиц без гражданства для участия на территории иностранного государства в вооруженном формировании одной из противоборствующих сторон, в вооруженных конфликтах, военных действиях, а равно финансирование или иное материальное обеспечение такой деятельности при отсутствии признаков преступления, предусмотренного статьей 132 настоящего Кодекса, –</p>
+        <div class="sanction">наказываются лишением свободы на срок от пяти до десяти лет со штрафом или без штрафа.</div>
+      </div>
+    </div>
+
+    <!-- 361⁴ -->
+    <div class="article" id="art361-4">
+      <p class="article-number">Статья 361<sup>4</sup></p>
+      <h2 class="article-title">Содействие экстремистской деятельности</h2>
+
+      <div class="part">
+        <p class="part-body"><span class="num">1.</span> Вербовка, иное вовлечение лица в экстремистскую деятельность, обучение, а равно иное содействие экстремистской деятельности –</p>
+        <div class="sanction">наказываются ограничением свободы на срок до четырех лет или лишением свободы на срок от двух до шести лет со штрафом или без штрафа.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="part">
+        <p class="part-body"><span class="num">2.</span> Те же действия, совершенные повторно, либо группой лиц по предварительному сговору, либо должностным лицом с использованием своих служебных полномочий, –</p>
+        <div class="sanction">наказываются ограничением свободы на срок от двух до пяти лет или лишением свободы на срок от трех до семи лет со штрафом или без штрафа.</div>
+      </div>
+    </div>
+
+    <!-- 361⁵ -->
+    <div class="article" id="art361-5">
+      <p class="article-number">Статья 361<sup>5</sup></p>
+      <h2 class="article-title">Прохождение обучения или иной подготовки для участия в экстремистской деятельности</h2>
+
+      <div class="part">
+        <p class="part-body">Прохождение лицом обучения или иной подготовки, заведомо для обучающегося имеющих целью его последующее участие в экстремистской деятельности, –</p>
+        <div class="sanction">наказывается ограничением свободы на срок до трех лет или лишением свободы на тот же срок со штрафом или без штрафа.</div>
+      </div>
+    </div>
+
+    <a class="btn-back">← Назад</a>
+
+  </div>
+</div>
+<script src="law-back.js"></script>
+</body>
+</html>
